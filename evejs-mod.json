@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.4/corp-ai-combat-0.1.4.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.5/corp-ai-combat-0.1.5.zip"
     }
   ],
   "evejsVersions": [
@@ -25,19 +25,19 @@
   "highlights": [],
   "history": [],
   "id": "corp-ai-combat",
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-07",
   "readme": [
     "详见MOD里的README"
   ],
   "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat",
   "requiresRestart": true,
-  "sha256": "231372bac3d7ddd31f4de9fd79210a74b382aa1628f6b65302f5cbe614ef7bee",
-  "sizeBytes": 41075,
+  "sha256": "c58297fcdcc7142329ec54e2f7955819feb36e1f4e38bf7145696035b0e4fba8",
+  "sizeBytes": 41114,
   "tags": [
     "战斗",
     "刷怪",
     "舰队",
     "0.0"
   ],
-  "version": "0.1.4"
+  "version": "0.1.5"
 }
