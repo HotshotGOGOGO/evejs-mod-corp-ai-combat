@@ -5,7 +5,7 @@
     "name": "没名堂"
   },
   "category": "AI",
-  "changelog": "",
+  "changelog": "稍微缓解了开火会导致卡顿的问题，AI应该会正确加入玩家的军团，掉落和打捞件也应该会正确进入军团机库了",
   "conflicts": [],
   "delisted": false,
   "description": "军团AI·舰队：0.0 驻地自动刷异常，需要本地有军团办公室，/fleet go启动舰队，/fleet stop收队，/fleet status查看现有舰队状态",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.5/corp-ai-combat-0.1.5.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.6/corp-ai-combat-0.1.6.zip"
     }
   ],
   "evejsVersions": [
@@ -25,19 +25,19 @@
   "highlights": [],
   "history": [],
   "id": "corp-ai-combat",
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-08",
   "readme": [
     "详见MOD里的README"
   ],
   "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat",
   "requiresRestart": true,
-  "sha256": "c58297fcdcc7142329ec54e2f7955819feb36e1f4e38bf7145696035b0e4fba8",
-  "sizeBytes": 41114,
+  "sha256": "19d5d49069b5f9d7500dd47720fcad228734cebeaf48ec086406541e74d7192e",
+  "sizeBytes": 43428,
   "tags": [
     "战斗",
     "刷怪",
     "舰队",
     "0.0"
   ],
-  "version": "0.1.5"
+  "version": "0.1.6"
 }
