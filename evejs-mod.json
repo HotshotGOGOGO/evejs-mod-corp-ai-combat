@@ -5,7 +5,7 @@
     "name": "没名堂"
   },
   "category": "AI",
-  "changelog": "· 更新了新人物新军团无法识别问题，在网页界面上增加了重新识别军团按钮，应该可以解决问题。。。",
+  "changelog": "再次更新，修复BUG，如有问题欢迎提出。",
   "conflicts": [],
   "delisted": false,
   "description": "军团AI·舰队：0.0 驻地自动刷异常，需要本地有军团办公室，/fleet go启动舰队，/fleet stop收队，/fleet status查看现有舰队状态。可以和军团控制台一起使用，更加便利。",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.8/corp-ai-combat-0.1.8.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.9/corp-ai-combat-0.1.9.zip"
     }
   ],
   "evejsVersions": [
@@ -25,19 +25,19 @@
   "highlights": [],
   "history": [],
   "id": "corp-ai-combat",
-  "publishedAt": "2026-12-10",
+  "publishedAt": "2026-12-11",
   "readme": [
     "详见MOD里的README"
   ],
   "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat",
   "requiresRestart": true,
-  "sha256": "784fd5a2fe0c5fc55df4a717073b7bea23a210f278137529e0abea7229131050",
-  "sizeBytes": 49425,
+  "sha256": "1ba691e17ffd1c1738faad125b639e717a0c1276add5a98153ad6429e387cbc7",
+  "sizeBytes": 60866,
   "tags": [
     "战斗",
     "刷怪",
     "舰队",
     "0.0"
   ],
-  "version": "0.1.8"
+  "version": "0.1.9"
 }
